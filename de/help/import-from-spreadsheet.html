@@ -59,7 +59,7 @@
   <h2>Die Datei vorbereiten</h2>
   <p>Numbers, Excel und Google Tabellen können eine Tabelle als CSV speichern. Jede Zeile ist eine Aufzeichnung; die erste Zeile enthält die Spaltennamen. Vialog braucht drei Spalten und kann ein paar weitere übernehmen:</p>
   <ul>
-    <li><strong>Datum und Uhrzeit</strong>, mit Zeitzone, in der Form <span class="path">2026-09-01T08:00:00+10:00</span>. Ein Datum ohne Uhrzeit oder eine Uhrzeit ohne Zeitzone wird abgelehnt statt geraten, ebenso ein Datum nach jetzt.</li>
+    <li><strong>Datum und Uhrzeit</strong>, mit Zeitzone, in der Form <span class="path">2026-09-01T08:00:00+10:00</span>. Ein Datum ohne Uhrzeit oder eine Uhrzeit ohne Zeitzone wird abgelehnt statt geraten, ebenso ein Zeitpunkt in der Zukunft.</li>
     <li><strong>Menge</strong>, die Zahl, die du erfasst hast, genau so, wie sie dasteht. Schreibt deine Tabelle <span class="path">0,5</span> statt <span class="path">0.5</span>, schalte <span class="path">Mengen verwenden ein Dezimalkomma</span> ein.</li>
     <li><strong>Einheit</strong>: <span class="path">mg</span>, <span class="path">mcg</span>, <span class="path">mL</span>, <span class="path">IU</span> oder <span class="path">device</span> für die Skalenstriche eines Geräts, mit einer Spalte <strong>Gerätebeschreibung</strong>, die sagt, welches Gerät.</li>
     <li><strong>Stelle</strong> und <strong>Notiz</strong>, beide optional.</li>
@@ -67,7 +67,7 @@
   <p>Nichts wird umgerechnet. Eine Aufzeichnung kommt mit der Menge und Einheit herein, die ihre Zeile angibt, wie jede Aufzeichnung in Vialog. Eine Datei kann bis zu 5.000 Zeilen enthalten und muss kleiner als 2 MB sein.</p>
 
   <h2>Die Spalten zuordnen</h2>
-  <p>Wähle <span class="path">Injektionen</span> als Aufzeichnungsart, das <span class="path">Trennzeichen</span> deiner Datei (<span class="path">Komma</span>, <span class="path">Semikolon</span> oder <span class="path">Tabulator</span>) und dann <span class="path">CSV wählen</span>. Spalten mit vertrauten Namen wie Datum, Menge, Einheit, Stelle und Notiz ordnet Vialog von selbst zu; prüfe jede unter <span class="path">Spalten zuordnen</span> und ändere, was nicht stimmt, oder setze eine Spalte auf <span class="path">Nicht zugeordnet</span>.</p>
+  <p>Wähle <span class="path">Injektionen</span> als Aufzeichnungsart, das <span class="path">Trennzeichen</span> deiner Datei (<span class="path">Komma</span>, <span class="path">Semikolon</span> oder <span class="path">Tabulator</span>) und dann <span class="path">CSV wählen</span>. Spalten mit vertrauten englischen Namen wie date, amount, unit, site und note ordnet Vialog von selbst zu; prüfe jede unter <span class="path">Spalten zuordnen</span> und ändere, was nicht stimmt, oder setze eine Spalte auf <span class="path">Nicht zugeordnet</span>.</p>
   <p>Aufzeichnungen kommen jeweils in eine Routine. Wähle sie unter <span class="path">In Routine importieren</span>, oder tippe auf <span class="path">Routine erstellen</span>, um sie gleich dort anzulegen. Enthält eine Datei mehrere Routinen, ordne die Spalte, die sie benennt, als <span class="path">Quellroutine</span> zu und wähle, welche dieser Import übernimmt; für die nächste importierst du noch einmal.</p>
 
   <h2>Prüfen, bevor etwas gesichert wird</h2>
@@ -82,7 +82,7 @@
   </ul>
 
   <h2>Körpermessungen</h2>
-  <p>Gewicht, Körperfett und Magermasse kommen auf dieselbe Weise herein, mit <span class="path">Körpermessungen</span> als Aufzeichnungsart. Eine Spalte <strong>Typ</strong> sagt, was jede Zeile ist; ohne sie ist jede Zeile ein Gewicht. Die Einheiten sind <span class="path">kg</span> oder <span class="path">lb</span> für Gewicht und Magermasse und <span class="path">%</span> für Körperfett. Wenn du Körpermessungen mit Health teilst, werden importierte ebenfalls geteilt; Werte, die ursprünglich aus Health stammen, bleiben außen vor.</p>
+  <p>Gewicht, Körperfett und Magermasse kommen auf dieselbe Weise herein, mit <span class="path">Körpermessungen</span> als Aufzeichnungsart. Eine Spalte <strong>Typ</strong> sagt auf Englisch, was jede Zeile ist (weight, body fat oder lean mass); ohne sie ist jede Zeile ein Gewicht. Die Einheiten sind <span class="path">kg</span> oder <span class="path">lb</span> für Gewicht und Magermasse und <span class="path">%</span> für Körperfett. Wenn du Körpermessungen mit Health teilst, werden importierte ebenfalls geteilt; Werte, die ursprünglich aus Health stammen, bleiben außen vor.</p>
 
   <div class="card">
     <p class="standing">Vialog ist eine persönliche Aufzeichnung. Es übernimmt, was du hereinbringst, so wie du es geschrieben hast, und empfiehlt kein Produkt, keine Menge und keine Änderung deiner Routine.</p>
