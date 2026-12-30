@@ -93,7 +93,7 @@ ul, ol { margin: 0 0 1em; padding-left: 1.3em; }
 li { margin-bottom: .4em; }
 li::marker { color: var(--accent); }
 code, pre { font: .9em/1.5 ui-monospace, "SF Mono", Menlo, monospace; }
-code { background: var(--track); padding: .1em .3em; border-radius: 5px; }
+code { background: var(--track); padding: .1em .3em; border-radius: 5px; overflow-wrap: anywhere; }
 pre {
   background: var(--paper); border: 1px solid var(--line); border-radius: 14px;
   padding: 16px 18px; overflow-x: auto; margin: 0 0 1.2em;
@@ -112,6 +112,7 @@ nav.crumbs img { width: 32px; height: 32px; border-radius: 8px; box-shadow: 0 4p
 nav.crumbs a { color: var(--muted); text-decoration: none; }
 nav.crumbs a:hover { color: var(--accent-ink); }
 .byline, .source { color: var(--muted); font-size: .92rem; }
+.source { margin-top: -10px; }   /* held up against the code above it */
 
 /* Paper: a card, drawn as the app's record slip — a colour band over a perforated tear line,
    with a notch each side where the slip would tear. */
@@ -119,9 +120,8 @@ nav.crumbs a:hover { color: var(--accent-ink); }
   position: relative;
   background: var(--paper);
   border-radius: 26px;
-  padding: 26px 28px 24px;
+  padding: 32px 28px 24px;
   margin: 40px 0 0;
-  padding-top: 32px;
   overflow: hidden;
   box-shadow: inset 0 7px 0 var(--accent), 0 0 0 1px rgba(var(--shadow), .05), 0 18px 40px -18px rgba(var(--shadow), .22);
 }
